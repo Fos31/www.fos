@@ -1,4 +1,4 @@
-jalankan
+jalankan : **Yudi Mulyadi@Workpro-Lite MINGW64 ~/OneDrive/Documents/ArangProd/coconut-charcoal-landing-page (main)
 lihat file package.json dibagian
   Debug
   "scripts": {
