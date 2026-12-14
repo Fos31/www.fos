@@ -1,17 +1,42 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
+    <!-- Google Site Verification -->
     <meta
       name="google-site-verification"
       content="HCQ7nadcNFx2Od5-ILgmJz8XUD0kl6jDdCvz1_D6ejQ"
     />
 
-    <title>FOS Coconut Charcoal Briquettes</title>
+    <title>FOS AS ENERGY — Coconut Charcoal Briquettes</title>
 
-    <!-- Google tag (gtag.js) -->
+    <!-- Dark Mode & Light Mode Initialization -->
+    <script>
+      (function () {
+        try {
+          var savedTheme = localStorage.getItem("fos-theme");
+
+          if (savedTheme === "light") {
+            document.documentElement.classList.remove("dark");
+          } else if (savedTheme === "dark") {
+            document.documentElement.classList.add("dark");
+          } else {
+            // Follow system preference if no saved theme exists
+            var prefersDark = window.matchMedia(
+              "(prefers-color-scheme: dark)"
+            ).matches;
+
+            document.documentElement.classList.toggle("dark", prefersDark);
+          }
+        } catch (e) {
+          document.documentElement.classList.add("dark");
+        }
+      })();
+    </script>
+
+    <!-- Google Ads Global Site Tag -->
     <script
       async
       src="https://www.googletagmanager.com/gtag/js?id=AW-18313052785"
@@ -29,8 +54,87 @@
       gtag("config", "AW-18313052785");
     </script>
 
+    <!-- AMP Analytics -->
+    <script
+      async
+      custom-element="amp-analytics"
+      src="https://cdn.ampproject.org/v0/amp-analytics-0.1.js"
+    ></script>
+  </head>
+
+  <body
+    class="bg-[#F7F7F5] dark:bg-[#0A0A0A] text-stone-900 dark:text-white antialiased"
+  >
+    <div id="root"></div>
+
+    <!-- Google Ads Conversion Tracking - AMP Analytics -->
+    <amp-analytics type="gtag" data-credentials="include">
+      <script type="application/json">
+        {
+          "vars": {
+            "gtag_id": "AW-18313052785",
+            "config": {
+              "AW-18313052785": {
+                "groups": "default"
+              }
+            }
+          },
+          "triggers": {
+            "C_Ii8P9K6dNEE": {
+              "on": "visible",
+              "vars": {
+                "event_name": "conversion",
+                "value": 1.0,
+                "currency": "IDR",
+                "transaction_id": "",
+                "send_to": [
+                  "AW-18313052785/V1kFCPrGhs8cEPGErJxE"
+                ]
+              }
+            }
+          }
+        }
+      </script>
+    </amp-analytics>
+
+    <!-- React Application -->
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
+<!-- <!doctype html>
+<html lang="en" class="dark"> -->
+  <!-- <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /> -->
+
+    <!-- <meta
+      name="google-site-verification"
+      content="HCQ7nadcNFx2Od5-ILgmJz8XUD0kl6jDdCvz1_D6ejQ"
+    /> -->
+<!-- 
+    <title>FOS Coconut Charcoal Briquettes</title> -->
+
+    <!-- Google tag (gtag.js) -->
+    <!-- <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=AW-18313052785"
+    ></script> -->
+
+    <!-- <script>
+      window.dataLayer = window.dataLayer || [];
+
+      function gtag() {
+        dataLayer.push(arguments);
+      } -->
+
+      <!-- gtag("js", new Date());
+
+      gtag("config", "AW-18313052785");
+    </script> -->
+
     <!-- Event snippet for Pembelian conversion page -->
-    <script>
+    <!-- <script>
       gtag('event', 'conversion', {
         'send_to': 'AW-18313052785/V1kFCPrGhs8cEPGErJxE',
         'value': 1.0,
@@ -38,19 +142,19 @@
       });
     </script>
     <script async custom-element="amp-analytics"
-    src="https://cdn.ampproject.org/v0/amp-analytics-0.1.js"></script>
+    src="https://cdn.ampproject.org/v0/amp-analytics-0.1.js"></script> -->
 
-  </head>
+  <!-- </head>
 
   <body>
-    <div id="root"></div>
+    <div id="root"></div> -->
 
     <!-- Google tag (gtag.js) -->
-    <amp-analytics type="gtag" data-credentials="include">
+    <!-- <amp-analytics type="gtag" data-credentials="include">
     <script type="application/json"> { "vars": { "gtag_id": "AW-18313052785", "config": { "AW-18313052785": { "groups": "default" } } }, 
     "triggers": {"C_Ii8P9K6dNEE": { "on": "visible", "vars": { "event_name": "conversion", "value": 1.0, "currency": "IDR", "transaction_id": "", "send_to": ["AW-18313052785/V1kFCPrGhs8cEPGErJxE"] } } } }
-    </script> </amp-analytics>
+    </script> </amp-analytics> -->
 
-    <script type="module" src="/src/main.tsx"></script>
+    <!-- <script type="module" src="/src/main.tsx"></script>
   </body>
-</html>
+</html> -->
