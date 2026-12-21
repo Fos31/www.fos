@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
+import productShowcaseImage from './assets/images/charcoal1kg_product_showcase_fos_1781360804359.jpg';
 import { 
   Menu, 
   X, 
@@ -495,7 +496,7 @@ export default function App() {
                 <div className="absolute bottom-0 right-0 w-4 h-4 border-b-2 border-r-2 border-amber-500" />
                 
                 <img 
-                  src="/src/assets/images/charcoal_product_showcase_fos_1781360804359.jpg" 
+                  src={productShowcaseImage}
                   alt="FOS Coconut Charcoal Briquettes Packaging and Glowing Hot Coals" 
                   referrerPolicy="no-referrer"
                   className="w-full object-cover transition-transform duration-500 group-hover:scale-[1.02] filter brightness-105"

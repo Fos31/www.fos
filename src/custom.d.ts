@@ -1,4 +1,5 @@
 // Allow importing image assets in TypeScript files
+declare module '*.css';
 declare module '*.jpg';
 declare module '*.jpeg';
 declare module '*.png';
