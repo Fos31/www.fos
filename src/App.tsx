@@ -1,5 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
+import darkLogo from './assets/images/charcoal_logo_dark_bg_1781622907683.jpg';
+import lightLogo from './assets/images/charcoal_flame_logo_1781622740135.jpg';
 import productShowcaseImage from './assets/images/charcoal1kg_product_showcase_fos_1781360804359.jpg';
 import { 
   Menu, 
@@ -175,11 +177,7 @@ export default function App() {
             {/* Logo in Modern Bold Industrial Style */}
             <div className="flex items-center gap-3 cursor-pointer group shrink-0" onClick={() => handleScrollTo('home')}>
               <img 
-                src={
-                  theme === 'dark'
-                    ? '/src/assets/images/charcoal_logo_dark_bg_1781622907683.jpg'
-                    : '/src/assets/images/charcoal_flame_logo_1781622740135.jpg'
-                }
+                src={theme === 'dark' ? darkLogo : lightLogo}
                 alt="FOS Logo" 
                 referrerPolicy="no-referrer"
                 className={`w-10 h-10 object-contain transition-transform group-hover:scale-105 ${
@@ -1023,11 +1021,7 @@ export default function App() {
               <span className="block text-[9px] uppercase tracking-widest text-stone-500 dark:text-white/40 mb-3">FOS_COCO</span>
               <div className="flex items-center gap-2">
                 <img 
-                  src={
-                    theme === 'dark'
-                      ? '/src/assets/images/charcoal_logo_dark_bg_1781622907683.jpg'
-                      : '/src/assets/images/charcoal_flame_logo_1781622740135.jpg'
-                  }
+                  src={theme === 'dark' ? darkLogo : lightLogo}
                   alt="FOS Logo" 
                   referrerPolicy="no-referrer"
                   className={`w-8 h-8 object-contain ${theme === 'dark' ? 'mix-blend-screen' : 'mix-blend-multiply'}`}
